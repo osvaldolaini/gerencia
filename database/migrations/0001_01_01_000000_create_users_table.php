@@ -17,7 +17,7 @@ return new class extends Migration
             $table->boolean('active');
             $table->boolean('viewVersion');
             $table->string('groups');
-            $table->string('accesses')->nullable();
+            $table->string('accesses', 500)->nullable();
             $table->string('activities')->nullable();
             $table->string('companies')->nullable();
             $table->string('panel');

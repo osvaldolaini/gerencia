@@ -11,6 +11,6 @@
                 @livewire('students.sheets-import')
             </div>
         @endif
-
+        @livewire('students.new-cards')
     </div>
 </div>

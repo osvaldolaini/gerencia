@@ -1,5 +1,11 @@
 <p align="center"><a href="https://github.com/osvaldolaini" target="_blank"><img src="https://avatars.githubusercontent.com/u/75580327?v=4" width="100" alt="Laravel Logo"></a></p>
 
+## Versão Santos Dumont 1.8.18 – 2026-12-02
+
+> Melhorias
+
+-   Crachá para alunos novos
+
 ## Versão Santos Dumont 1.8.17 – 2026-11-13
 
 > Melhorias
